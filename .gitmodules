@@ -1,0 +1,3 @@
+[submodule "vendor/pymodel-watermark-remover"]
+	path = vendor/pymodel-watermark-remover
+	url = https://github.com/PyModel/watermark-remover.git
