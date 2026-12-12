@@ -39,6 +39,7 @@ The integrated skill selects among research, argument review, academic writing, 
 | `qualitative-social-science-humanizer/` | Genuine author-voice preservation for interpretive social science | [XuyueyangHe](https://github.com/XuyueyangHe/Qualitative-social-science-humanizer) |
 | `natural-non-native-academic-english/` | Correct, restrained English editing without unnecessary native-speaker polishing | Locally authored mode |
 | `academic-research-human-voice/` | Default entry point and mode router | Derived workflow |
+| `humanities-thesis-skill/` | Chinese-first humanities/social-science thesis workflow: research questions, theory, literature, close reading and text review | [ganzhi-black](https://github.com/ganzhi-black/humanities-thesis-skill) (MIT) |
 
 ## Anti-defensive writing · 默认反防御规则
 The integrated workflow now includes three anti-defensive writing modules. When this repository is actually read for a prose or academic editing task, use `anti-defensive-writing/` as the general style pass and `anti-defensive-writing-zh/` for Chinese; use `anti-defensive-academic-press-release/` selectively for academic abstracts, introductions, contribution statements, conclusions, and responses to reviewers. For English manuscript guidance in the third module, see its `references/english-version.md`.
@@ -51,6 +52,7 @@ This GitHub library stores copies of instructions; it does **not** guarantee tha
 In a new conversation, provide the URL of `skills/academic-research-human-voice/SKILL.md` from this branch and ask the assistant to read and follow it, specifying the task. A repository copy **does not automatically install a Skill in ChatGPT** or guarantee cross-conversation triggering.
 
 ## Scope and reuse
+- `humanities-thesis-skill/` is copied from [ganzhi-black/humanities-thesis-skill](https://github.com/ganzhi-black/humanities-thesis-skill), including its core instructions, references, Python scripts, requirements, README and original MIT licence. The upstream attribution and copyright notice are retained. The scripts have been copied but not executed, and their dependencies have not been installed.
 - Most upstream `SKILL.md` instructions are copied verbatim; the Adkid-Zephyr Chinese skill frontmatter `name` is changed to `anti-defensive-academic-press-release` to avoid a collision with Kiterlin's skill. This is **not a full clone** of every original repository. Some references, scripts, or project workflows used by these upstream files may not be present.
 - Upstream skill instructions are treated as guidance, not automatic authorization to run code or send private manuscript data elsewhere.
 - No external scripts have been executed. No user documents, unpublished research, credentials, or personal records have been added here.
